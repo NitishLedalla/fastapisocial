@@ -1,0 +1,5 @@
+__pycache__
+venv/
+.env
+alembic/versions/__pycache__/
+.DS_Store
